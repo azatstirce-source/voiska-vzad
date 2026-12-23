@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Войска ВЗАД — официальный портал</title>
+<style>
+:root{--bg:#101711;--panel:#1b281d;--panel2:#243326;--gold:#d8bd78;--muted:#a9b5a4;--line:#3a4b39}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f0f2e9;font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{background:linear-gradient(120deg,#17251a,#293b28);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:1.5px;color:var(--gold)}
+.crest{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:23px}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#d7dfd1;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+main{max-width:1120px;margin:auto;padding:30px 22px}
+.hero{min-height:360px;border:1px solid var(--line);border-radius:18px;padding:42px;background:linear-gradient(110deg,rgba(13,22,14,.96),rgba(22,39,23,.78)),radial-gradient(circle at 85% 30%,#60734c,#17251a);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero:after{content:"ВЗ";position:absolute;right:4%;bottom:-70px;font-size:270px;font-weight:900;color:#ffffff08;pointer-events:none}
+.kicker{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(38px,7vw,72px);line-height:1.02;margin:12px 0;max-width:650px}
+.hero p{color:#c1cbbd;max-width:560px}
+.btn{display:inline-block;background:var(--gold);color:#172017;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin-top:12px}
+.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold);margin-left:8px}
+.section{margin-top:42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}
+h2{font-size:25px;margin:0}.sub{color:var(--muted);font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:20px}
+.stat strong{font-size:32px;color:var(--gold);display:block}.stat span{color:var(--muted);font-size:13px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.news-tag{font-size:10px;color:var(--gold);letter-spacing:1.5px;font-weight:bold}
+.card h3{margin:9px 0 6px}.card p{color:#b7c2b3;font-size:14px;margin:0}
+.rank{display:flex;align-items:center;gap:12px}.rank .medal{font-size:26px}.rank small{display:block;color:var(--muted)}
+.notice{border-left:3px solid var(--gold);background:#202d21;padding:17px 20px;border-radius:0 10px 10px 0;color:#d4ddce}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form input,.form select{width:100%;padding:13px;border-radius:8px;border:1px solid var(--line);background:#111b13;color:#f1f3eb}
+.form button{grid-column:1/-1;justify-self:start}
+#response{color:var(--gold);min-height:24px;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:25px;text-align:center;color:#8e9a8b;font-size:12px}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{padding:28px 22px;min-height:330px}.stats{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:1fr}.form{grid-template-columns:1fr}.form button{grid-column:auto}.hero:after{font-size:180px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand"><div class="crest">⚔</div><div>ВОЙСКА ВЗАД<small style="display:block;color:#9eaa98;font-size:9px;letter-spacing:2px">ПОРТАЛ ВЕДОМСТВА</small></div></div>
+  <nav><a href="#about">О ведомстве</a><a href="#news">Новости</a><a href="#ranks">Звания</a><a href="#join">Военкомат</a></nav>
+</div></header>
+<main>
+<section class="hero" id="about"><div>
+  <div class="kicker">ВЫМЫШЛЕННОЕ ВОЕННОЕ ВЕДОМСТВО</div>
+  <h1>СЛУЖИМ ТАМ,<br>ГДЕ НЕ ЖДУТ.</h1>
+  <p>Дисциплина, порядок и стратегическое перемещение в неизвестном направлении. Добро пожаловать на официальный портал Войск ВЗАД.</p>
+  <a class="btn" href="#join">ПОДАТЬ ЗАЯВКУ</a><a class="btn secondary" href="#news">СВОДКА ДНЯ</a>
+</div></section>
+
+<section class="section"><div class="section-head"><h2>Ведомственная статистика</h2><span class="sub">Данные полностью вымышлены</span></div>
+<div class="stats">
+  <div class="card stat"><strong>1 488</strong><span>Числятся в строю</span></div>
+  <div class="card stat"><strong>42</strong><span>Подразделения</span></div>
+  <div class="card stat"><strong>0</strong><span>Потерянных тапочек</span></div>
+  <div class="card stat"><strong>99%</strong><span>Готовность к обеду</span></div>
+</div></section>
+
+<section class="section" id="news"><div class="section-head"><h2>Последние новости</h2><span class="sub">Внутренняя сводка</span></div>
+<div class="grid3">
+  <article class="card"><div class="news-tag">УЧЕНИЯ · 23.12.2026</div><h3>Операция «Последний сухарь»</h3><p>Учебная задача выполнена. Запасы сухарей восстановлены, моральный дух стабилизирован.</p></article>
+  <article class="card"><div class="news-tag">ДИСЦИПЛИНА · 22.12.2026</div><h3>Подъём перенесён</h3><p>Учения «Подъём в 06:00» временно перенесены на время, когда все проснутся.</p></article>
+  <article class="card"><div class="news-tag">СНАБЖЕНИЕ · 20.12.2026</div><h3>Поступление канцелярии</h3><p>На склад доставлены три ручки. Одна уже назначена ответственной за отчётность.</p></article>
+</div></section>
+
+<section class="section" id="ranks"><div class="section-head"><h2>Воинские звания</h2><span class="sub">Карьерная лестница ведомства</span></div>
+<div class="grid3">
+  <div class="card rank"><div class="medal">🪖</div><div><b>Новобранец</b><small>Пока изучает, где столовая</small></div></div>
+  <div class="card rank"><div class="medal">🎖️</div><div><b>Рядовой ВЗАД</b><small>Освоил строевой шаг</small></div></div>
+  <div class="card rank"><div class="medal">⭐</div><div><b>Младший прапорщик</b><small>Отвечает за печати</small></div></div>
+  <div class="card rank"><div class="medal">⭐⭐</div><div><b>Капитан тыла</b><small>Знает все пути к кухне</small></div></div>
+  <div class="card rank"><div class="medal">⭐⭐⭐</div><div><b>Генерал-полковник</b><small>Утверждает важные перекуры</small></div></div>
+  <div class="card rank"><div class="medal">👑</div><div><b>Верховный командир</b><small>Подписывает приказы красной ручкой</small></div></div>
+</div></section>
+
+<section class="section"><div class="notice"><b>СЛУЖЕБНОЕ ОБЪЯВЛЕНИЕ</b><br>Все операции, звания, подразделения и статистика на этом сайте вымышлены. Портал создан исключительно в юмористических целях.</div></section>
+
+<section class="section" id="join"><div class="section-head"><h2>Виртуальный военкомат</h2><span class="sub">Регистрация в шуточном реестре</span></div>
+<div class="card"><form class="form" id="joinForm">
+  <input id="name" placeholder="Позывной или имя" maxlength="30" required>
+  <select id="branch"><option value="">Выбери подразделение</option><option>Отдел стратегического сна</option><option>Служба сухарного обеспечения</option><option>Главное управление тапочек</option><option>Департамент важных бумаг</option></select>
+  <button class="btn" type="submit">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+</form><p id="response" aria-live="polite"></p></div></section>
+</main>
+<footer>© 2026 ВОЙСКА ВЗАД · ЮМОРИСТИЧЕСКИЙ ПРОЕКТ · НЕ ЯВЛЯЕТСЯ РЕАЛЬНОЙ ВОЕННОЙ ОРГАНИЗАЦИЕЙ</footer>
+<script>
+document.getElementById('joinForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const name=document.getElementById('name').value.trim();
+ const branch=document.getElementById('branch').value;
+ if(!name||!branch){document.getElementById('response').textContent='Заполни оба поля, боец.';return;}
+ document.getElementById('response').textContent='Заявка принята, '+name+'! Предварительное распределение: '+branch+'. (Это демо, данные никуда не отправляются.)';
+ this.reset();
+});
+</script>
+</body></html>
